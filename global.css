@@ -5,13 +5,13 @@
 @import 'nativewind/theme';
 
 @theme {
-	--color-background: #fff9e3;
+	--color-background: #ffffff;
 	--color-foreground: #081126;
 	--color-card: #fff8e7;
 	--color-muted: #f6eecf;
 	--color-muted-foreground: rgba(0, 0, 0, 0.6);
 	--color-primary: #081126;
-	--color-accent: #ea7a53;
+	--color-accent: #eba0ac;
 	--color-border: rgba(0, 0, 0, 0.1);
 	--color-success: #16a34a;
 	--color-destructive: #dc2626;
@@ -79,11 +79,11 @@
 	}
 
 	.home-add-icon {
-		@apply size-12;
+		@apply size-8;
 	}
 
 	.home-balance-card {
-		@apply my-2.5 min-h-50 justify-between gap-5 rounded-bl-4xl rounded-tr-4xl bg-accent p-6;
+		@apply my-2.5 min-h-50 justify-between gap-5 rounded-bl-4xl rounded-tr-4xl bg-primary p-6;
 	}
 
 	.home-balance-label {
@@ -127,7 +127,7 @@
 	}
 
 	.upcoming-icon {
-		@apply size-14;
+		@apply size-10 m-2;
 	}
 
 	.upcoming-price {
@@ -143,11 +143,11 @@
 	}
 
 	.sub-card {
-		@apply rounded-2xl border border-border p-4;
+		@apply rounded-2xl border border-black/20 p-4;
 	}
 
 	.sub-card-expanded {
-		@apply bg-subscription;
+		@apply bg-white border border-black/20;
 	}
 
 	.sub-head {
@@ -211,7 +211,7 @@
 	}
 
 	.sub-cancel {
-		@apply mt-2 items-center rounded-full bg-primary py-4;
+		@apply mt-2 items-center rounded-full bg-primary/90 py-4;
 	}
 
 	.sub-cancel-disabled {
