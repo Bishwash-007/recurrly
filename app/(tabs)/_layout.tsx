@@ -5,6 +5,7 @@ import clsx from 'clsx';
 
 import { tabs } from '@/constants/data';
 import { colors, components } from '@/constants/theme';
+import { TabIconProps } from '@/types/type';
 
 const tabbar = components.tabBar;
 
@@ -54,7 +55,7 @@ const TabsLayout = () => {
 							tabBarIcon: ({ focused }) => (
 								<TabIcon focused={focused} icon={tab.icon} />
 							),
-                            // href : tab.title null
+							// href : tab.title null
 						}}
 					/>
 				);
