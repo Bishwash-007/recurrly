@@ -1,6 +1,6 @@
 # Subscription Tracker API - cURL Documentation
 
-Base URL: `http://localhost:3000/api/v1`
+Base URL: `http://localhost:5500/api/v1`
 
 ---
 
@@ -8,7 +8,7 @@ Base URL: `http://localhost:3000/api/v1`
 
 ### Sign Up
 ```bash
-curl -X POST http://localhost:3000/api/v1/auth/sign-up \
+curl -X POST http://localhost:5500/api/v1/auth/sign-up \
   -H "Content-Type: application/json" \
   -d '{
     "name": "John Doe",
@@ -19,7 +19,7 @@ curl -X POST http://localhost:3000/api/v1/auth/sign-up \
 
 ### Sign In
 ```bash
-curl -X POST http://localhost:3000/api/v1/auth/sign-in \
+curl -X POST http://localhost:5500/api/v1/auth/sign-in \
   -H "Content-Type: application/json" \
   -d '{
     "email": "john@example.com",
@@ -29,7 +29,7 @@ curl -X POST http://localhost:3000/api/v1/auth/sign-in \
 
 ### Sign Out
 ```bash
-curl -X POST http://localhost:3000/api/v1/auth/sign-out \
+curl -X POST http://localhost:5500/api/v1/auth/sign-out \
   -H "Authorization: Bearer <token>"
 ```
 
@@ -39,18 +39,18 @@ curl -X POST http://localhost:3000/api/v1/auth/sign-out \
 
 ### Get All Users
 ```bash
-curl -X GET http://localhost:3000/api/v1/users
+curl -X GET http://localhost:5500/api/v1/users
 ```
 
 ### Get User by ID
 ```bash
-curl -X GET http://localhost:3000/api/v1/users/<user_id> \
+curl -X GET http://localhost:5500/api/v1/users/<user_id> \
   -H "Authorization: Bearer <token>"
 ```
 
 ### Create User (placeholder)
 ```bash
-curl -X POST http://localhost:3000/api/v1/users \
+curl -X POST http://localhost:5500/api/v1/users \
   -H "Content-Type: application/json" \
   -d '{
     "name": "John Doe",
@@ -61,7 +61,7 @@ curl -X POST http://localhost:3000/api/v1/users \
 
 ### Update User (placeholder)
 ```bash
-curl -X PUT http://localhost:3000/api/v1/users/<user_id> \
+curl -X PUT http://localhost:5500/api/v1/users/<user_id> \
   -H "Content-Type: application/json" \
   -H "Authorization: Bearer <token>" \
   -d '{
@@ -71,7 +71,7 @@ curl -X PUT http://localhost:3000/api/v1/users/<user_id> \
 
 ### Delete User (placeholder)
 ```bash
-curl -X DELETE http://localhost:3000/api/v1/users/<user_id> \
+curl -X DELETE http://localhost:5500/api/v1/users/<user_id> \
   -H "Authorization: Bearer <token>"
 ```
 
@@ -81,19 +81,19 @@ curl -X DELETE http://localhost:3000/api/v1/users/<user_id> \
 
 ### Get All Subscriptions
 ```bash
-curl -X GET http://localhost:3000/api/v1/subscriptions \
+curl -X GET http://localhost:5500/api/v1/subscriptions \
   -H "Authorization: Bearer <token>"
 ```
 
 ### Get Subscription by ID
 ```bash
-curl -X GET http://localhost:3000/api/v1/subscriptions/<subscription_id> \
+curl -X GET http://localhost:5500/api/v1/subscriptions/<subscription_id> \
   -H "Authorization: Bearer <token>"
 ```
 
 ### Create Subscription
 ```bash
-curl -X POST http://localhost:3000/api/v1/subscriptions \
+curl -X POST http://localhost:5500/api/v1/subscriptions \
   -H "Content-Type: application/json" \
   -H "Authorization: Bearer <token>" \
   -d '{
@@ -111,7 +111,7 @@ curl -X POST http://localhost:3000/api/v1/subscriptions \
 
 ### Update Subscription (placeholder)
 ```bash
-curl -X PUT http://localhost:3000/api/v1/subscriptions/<subscription_id> \
+curl -X PUT http://localhost:5500/api/v1/subscriptions/<subscription_id> \
   -H "Content-Type: application/json" \
   -H "Authorization: Bearer <token>" \
   -d '{
@@ -121,25 +121,25 @@ curl -X PUT http://localhost:3000/api/v1/subscriptions/<subscription_id> \
 
 ### Delete Subscription (placeholder)
 ```bash
-curl -X DELETE http://localhost:3000/api/v1/subscriptions/<subscription_id> \
+curl -X DELETE http://localhost:5500/api/v1/subscriptions/<subscription_id> \
   -H "Authorization: Bearer <token>"
 ```
 
 ### Get User Subscriptions
 ```bash
-curl -X GET http://localhost:3000/api/v1/subscriptions/user/<user_id> \
+curl -X GET http://localhost:5500/api/v1/subscriptions/user/<user_id> \
   -H "Authorization: Bearer <token>"
 ```
 
 ### Cancel Subscription (placeholder)
 ```bash
-curl -X PUT http://localhost:3000/api/v1/subscriptions/<subscription_id>/cancel \
+curl -X PUT http://localhost:5500/api/v1/subscriptions/<subscription_id>/cancel \
   -H "Authorization: Bearer <token>"
 ```
 
 ### Get Upcoming Renewals (placeholder)
 ```bash
-curl -X GET http://localhost:3000/api/v1/subscriptions/upcoming-renewals \
+curl -X GET http://localhost:5500/api/v1/subscriptions/upcoming-renewals \
   -H "Authorization: Bearer <token>"
 ```
 
@@ -149,7 +149,7 @@ curl -X GET http://localhost:3000/api/v1/subscriptions/upcoming-renewals \
 
 ### Trigger Subscription Reminder
 ```bash
-curl -X POST http://localhost:3000/api/v1/workflows/subscription/reminder \
+curl -X POST http://localhost:5500/api/v1/workflows/subscription/reminder \
   -H "Content-Type: application/json" \
   -d '{
     "subscriptionId": "<subscription_id>"
